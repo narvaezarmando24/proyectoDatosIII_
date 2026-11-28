@@ -1,19 +1,56 @@
-# Build results
-bin/
-obj/
+# ==========================================================
+# Reglas del proyecto P1D3 (C# Windows Forms / .NET)
+# Prohibido subir ejecutables (.exe) ni carpetas compiladas
+# ==========================================================
 
-# Visual Studio cache/options
-.vs/
-*.user
-*.suo
-*.userosscache
-*.sln.docview
+# Carpetas de compilacion (obligatorio ignorar segun P1D3)
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+artifacts/
 
-# No executables
+# Ejecutables, binarios y simbolos de depuracion (prohibido subir .exe)
 *.exe
 *.dll
 *.pdb
+*.msi
+*.msix
+*.appx
+*.cache
+*.resources
 
-# Windows temp/logs
-Thumbs.db
+# Visual Studio / IDEs (archivos locales de sesion y cache)
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.wsuo
+*.userosscache
+*.sln.docview
+*.slnx.sqlite
+*.userprefs
+*.opendb
+*.VC.db
+
+# NuGet / paquetes externos (no permitidos en P1D3; evita subirlos si VS los crea)
+packages/
+*.nupkg
+*.snupkg
+
+# Archivos temporales de audio/multimedia y sistema
+# (El MP3 de Base64 debe ir a Path.GetTempPath(), nunca al repo)
+*.mp3
+*.wav
+*.tmp
+*.temp
+*.bak
 *.log
+Thumbs.db
+Desktop.ini
+.DS_Store
