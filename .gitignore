@@ -1,0 +1,19 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio cache/options
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docview
+
+# No executables
+*.exe
+*.dll
+*.pdb
+
+# Windows temp/logs
+Thumbs.db
+*.log
