@@ -4,6 +4,12 @@ using System.Collections;
 
 namespace ProyectoDatosIII_
 {
+    // =====================================================================
+    // TDA PILA (implementada con bicola)
+    // Usada en: Fase 2 (parseo de líneas con pilaConBicola<char>),
+    //           Fase 3 (invertir colaGuardado con pilaConBicola<Registro>),
+    //           Fase 5 (invertir texto con pilaConBicola<char>)
+    // =====================================================================
     public class pilaConBicola<T> : IEnumerable<T>
     {
         private readonly bicola<T> interna = new bicola<T>();

@@ -46,6 +46,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AudioPlayer.cs" />
     <Compile Include="bicola.cs" />
     <Compile Include="colaConBicola.cs" />
     <Compile Include="Form1.cs">
@@ -54,6 +55,19 @@
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormCarrusel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCarrusel.Designer.cs">
+      <DependentUpon>FormCarrusel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCreditos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCreditos.Designer.cs">
+      <DependentUpon>FormCreditos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pagina.cs" />
     <Compile Include="pilaConBicola.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />

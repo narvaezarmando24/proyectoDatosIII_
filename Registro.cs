@@ -6,7 +6,12 @@ using System.Threading.Tasks;
 
 namespace ProyectoDatosIII_
 {
-        public class Registro
+    // =====================================================================
+    // TDA REGISTRO — modelo de datos leído del archivo transmisiones.txt
+    // Usado en: Fase 1 (lectura), Fase 2 (parseo), Fase 3 (Round-Robin),
+    //           Fase 4 (Destroyer), Fase 5 (StoryBuilder)
+    // =====================================================================
+    public class Registro
         {
             public int Id { get; set; }
             public int Canal { get; set; }

@@ -4,6 +4,11 @@ using System.Collections;
 
 namespace ProyectoDatosIII_
 {
+    // =====================================================================
+    // TDA BICOLA (Deque doblemente encadenada)
+    // Usada en: Fase 3 (invertir colaGuardado), Fase 5 (bicolaPaginas),
+    //           Fase 6 (navegación del carrusel)
+    // =====================================================================
     public class bicola<T> : IEnumerable<T>
     {
         private class nodo

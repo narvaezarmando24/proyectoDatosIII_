@@ -4,6 +4,12 @@ using System.Collections;
 
 namespace ProyectoDatosIII_
 {
+    // =====================================================================
+    // TDA COLA (implementada con bicola)
+    // Usada en: Fase 2 (canal1, canal2, canal3),
+    //           Fase 3 (colaGuardado, colaEliminados),
+    //           Fase 4 (vaciado de colaEliminados)
+    // =====================================================================
     public class colaConBicola<T> : IEnumerable<T>
     {
         private readonly bicola<T> interna = new bicola<T>();
