@@ -198,7 +198,7 @@ namespace ProyectoDatosIII_
 
         private void RoundRobinSimulator()
         {
-            // Reiniciamos las colas de salida por si se vuelve a correr desde cero
+            
             colaGuardado = new colaConBicola<Registro>();
             colaEliminados = new colaConBicola<Registro>();
 
@@ -275,18 +275,18 @@ namespace ProyectoDatosIII_
             return false;
         }
 
-        // Usa una pila auxiliar para voltear el orden actual de colaGuardado
+        
         private void InvertirColaGuardado()
         {
             pilaConBicola<Registro> pilaAux = new pilaConBicola<Registro>();
 
-            // Vaciamos la cola dentro de la pila (el primero pasa al fondo, el último al tope)
+            // pasamos la cola dentro de la pila
             while (!colaGuardado.estaVacia())
             {
                 pilaAux.apilar(colaGuardado.Desencolar());
             }
 
-            // Regresamos todo de la pila a la cola (ahora salen en orden inverso)
+            // Invertido
             while (!pilaAux.estaVacia())
             {
                 colaGuardado.Encolar(pilaAux.desapilar());
@@ -360,6 +360,7 @@ namespace ProyectoDatosIII_
 
         private void StoryBuilder()
         {
+            //inicializar variables
             bicolaPaginas = new bicola<Pagina>();
             audioBase64 = string.Empty;
 
