@@ -61,6 +61,12 @@
     <Compile Include="FormCarrusel.Designer.cs">
       <DependentUpon>FormCarrusel.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormCreditos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCreditos.Designer.cs">
+      <DependentUpon>FormCreditos.cs</DependentUpon>
+    </Compile>
     <Compile Include="Pagina.cs" />
     <Compile Include="pilaConBicola.cs" />
     <Compile Include="Program.cs" />
